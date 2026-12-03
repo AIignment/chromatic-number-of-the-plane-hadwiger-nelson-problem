@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Chromat
 ### Unlocks
 
 - [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/pm-206-frontier|Map barriers, subcases & attack frontier for Chromatic Number of the Plane (Hadwiger--Nelson Problem)]]
+- [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_cdb0ea2f11e2|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]]
 
 <!-- agihome:end -->
 

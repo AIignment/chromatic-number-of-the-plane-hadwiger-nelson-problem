@@ -30,6 +30,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/pm-206-formalize|Formalize Chromatic Number of the Plane (Hadwiger--Nelson Problem) in Lean 4]]
 
+### Unlocks
+
+- [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_cdb0ea2f11e2|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]]
+
 <!-- agihome:end -->
 
 ## Notes
