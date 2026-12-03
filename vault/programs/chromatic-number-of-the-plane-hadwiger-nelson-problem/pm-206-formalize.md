@@ -4,7 +4,7 @@ type: step
 program: "chromatic-number-of-the-plane-hadwiger-nelson-problem"
 title: "Formalize Chromatic Number of the Plane (Hadwiger--Nelson Problem) in Lean 4"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/chromatic-number-of-the-plane-hadwiger-nelson-p
 tags:
   - agihome/step
   - agihome/program/chromatic-number-of-the-plane-hadwiger-nelson-problem
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Formalize Chromatic Number of the Plane (Hadwiger--Nelson Problem) in Lean 4
 
-Program: [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/index|Chromatic Number of the Plane (Hadwiger--Nelson Problem)]] · Status: `open` · Kind: `think` · Weight: 20
+Program: [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/index|Chromatic Number of the Plane (Hadwiger--Nelson Problem)]] · Status: `verified` · Kind: `think` · Weight: 20
 
 ## Statement
 

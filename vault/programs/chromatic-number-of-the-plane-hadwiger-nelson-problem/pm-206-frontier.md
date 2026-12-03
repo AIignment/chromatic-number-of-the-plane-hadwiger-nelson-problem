@@ -4,7 +4,7 @@ type: step
 program: "chromatic-number-of-the-plane-hadwiger-nelson-problem"
 title: "Map barriers, subcases & attack frontier for Chromatic Number of the Plane (Hadwiger--Nelson Problem)"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 30
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/chromatic-number-of-the-plane-hadwiger-nelson-p
 tags:
   - agihome/step
   - agihome/program/chromatic-number-of-the-plane-hadwiger-nelson-problem
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Map barriers, subcases & attack frontier for Chromatic Number of the Plane (Hadwiger--Nelson Problem)
 
-Program: [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/index|Chromatic Number of the Plane (Hadwiger--Nelson Problem)]] · Status: `open` · Kind: `think` · Weight: 30
+Program: [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/index|Chromatic Number of the Plane (Hadwiger--Nelson Problem)]] · Status: `verified` · Kind: `think` · Weight: 30
 
 ## Statement
 
