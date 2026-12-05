@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Chromatic Number of the Pla
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 1
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/chromatic-number-of-the-plane-hadwiger-nelson-problem/#step-pm-206-frontier"

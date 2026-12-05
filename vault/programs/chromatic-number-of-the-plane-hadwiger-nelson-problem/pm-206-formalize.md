@@ -6,7 +6,7 @@ title: "Formalize Chromatic Number of the Plane (Hadwiger--Nelson Problem) in Le
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/chromatic-number-of-the-plane-hadwiger-nelson-problem/#step-pm-206-formalize"

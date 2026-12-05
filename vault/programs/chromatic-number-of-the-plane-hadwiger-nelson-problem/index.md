@@ -26,8 +26,8 @@ Determine the chromatic number of the Euclidean plane: the minimum number of col
 ## Steps
 
 - [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/pm-206-formalize|Formalize Chromatic Number of the Plane (Hadwiger--Nelson Problem) in Lean 4]] `verified` · w20
-- [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_cdb0ea2f11e2|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]] `verified` · w60
 - [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/pm-206-frontier|Map barriers, subcases & attack frontier for Chromatic Number of the Plane (Hadwiger--Nelson Problem)]] `verified` · w30
+- [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_cdb0ea2f11e2|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]] `verified` · w60
 
 <!-- agihome:end -->
 
