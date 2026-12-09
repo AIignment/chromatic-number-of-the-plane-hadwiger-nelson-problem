@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Chromatic Number of the Pla
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/chromatic-number-of-the-plane-hadwiger-nelson-problem/#step-pm-206-frontier"
@@ -33,6 +33,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Unlocks
 
 - [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_cdb0ea2f11e2|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]]
+- [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_7cf62baa0255|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]]
 
 <!-- agihome:end -->
 

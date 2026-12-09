@@ -6,7 +6,7 @@ title: "Formalize Chromatic Number of the Plane (Hadwiger--Nelson Problem) in Le
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 2
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/chromatic-number-of-the-plane-hadwiger-nelson-problem/#step-pm-206-formalize"
@@ -30,6 +30,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Chromat
 
 - [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/pm-206-frontier|Map barriers, subcases & attack frontier for Chromatic Number of the Plane (Hadwiger--Nelson Problem)]]
 - [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_cdb0ea2f11e2|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]]
+- [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_7cf62baa0255|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]]
 
 <!-- agihome:end -->
 
