@@ -6,7 +6,7 @@ title: "Determine the exact one-color-per-square count at side 1/sqrt(2)"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/chromatic-number-of-the-plane-hadwiger-nelson-problem/#step-task_5cfe47fa04b8c15b"
@@ -29,6 +29,10 @@ Classify the differences of tile indices that create a unit-distance conflict at
 ### Requires
 
 - [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_7cf62baa0255|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]]
+
+### Unlocks
+
+- [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_982dc6166a23|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]]
 
 <!-- agihome:end -->
 

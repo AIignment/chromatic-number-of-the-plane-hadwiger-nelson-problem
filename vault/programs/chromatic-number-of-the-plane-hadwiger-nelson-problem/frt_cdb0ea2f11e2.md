@@ -6,7 +6,7 @@ title: "Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Probl
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 2
+downstream: 6
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/chromatic-number-of-the-plane-hadwiger-nelson-problem/#step-frt_cdb0ea2f11e2"
@@ -34,6 +34,7 @@ Determine the chromatic number of the Euclidean plane: the minimum number of col
 ### Unlocks
 
 - [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_7cf62baa0255|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]]
+- [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_982dc6166a23|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]]
 
 <!-- agihome:end -->
 

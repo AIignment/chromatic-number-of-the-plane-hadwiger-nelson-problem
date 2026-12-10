@@ -30,6 +30,10 @@ Determine the chromatic number of the Euclidean plane: the minimum number of col
 - [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_cdb0ea2f11e2|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]] `verified` · w60
 - [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_7cf62baa0255|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]] `verified` · w60
 - [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/task_5cfe47fa04b8c15b|Determine the exact one-color-per-square count at side 1/sqrt(2)]] `verified` · w10
+- [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_982dc6166a23|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]] `verified` · w60
+- [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/task_40a35c260fd16db4|Prove optimality of twelve lattice-coset colors in the strict square band]] `verified` · w10
+- [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/task_9a843dd4efe71ac4|Use Euclidean circle packing to bound arbitrary square-cell colorings]] `verified` · w10
+- [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/task_4c1084e44e5884d0|Classify the newly allowed close pairs at the lower square endpoint]] `verified` · w10
 
 <!-- agihome:end -->
 
