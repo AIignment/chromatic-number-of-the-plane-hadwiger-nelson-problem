@@ -6,7 +6,7 @@ title: "Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Probl
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 6
+downstream: 7
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/chromatic-number-of-the-plane-hadwiger-nelson-problem/#step-frt_cdb0ea2f11e2"

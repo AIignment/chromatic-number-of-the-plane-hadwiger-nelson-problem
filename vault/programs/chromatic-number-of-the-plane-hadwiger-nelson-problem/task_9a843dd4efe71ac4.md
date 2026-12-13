@@ -6,7 +6,7 @@ title: "Use Euclidean circle packing to bound arbitrary square-cell colorings"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 1
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/chromatic-number-of-the-plane-hadwiger-nelson-problem/#step-task_9a843dd4efe71ac4"

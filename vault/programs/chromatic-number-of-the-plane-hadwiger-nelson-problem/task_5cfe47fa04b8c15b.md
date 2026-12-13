@@ -6,7 +6,7 @@ title: "Determine the exact one-color-per-square count at side 1/sqrt(2)"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 4
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/chromatic-number-of-the-plane-hadwiger-nelson-problem/#step-task_5cfe47fa04b8c15b"
