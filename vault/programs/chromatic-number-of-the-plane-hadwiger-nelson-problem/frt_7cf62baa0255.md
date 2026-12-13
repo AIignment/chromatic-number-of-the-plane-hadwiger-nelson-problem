@@ -34,6 +34,7 @@ Determine the chromatic number of the Euclidean plane: the minimum number of col
 
 ### Unlocks
 
+- [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_2549f607b030|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]]
 - [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/task_5cfe47fa04b8c15b|Determine the exact one-color-per-square count at side 1/sqrt(2)]]
 - [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_982dc6166a23|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]]
 

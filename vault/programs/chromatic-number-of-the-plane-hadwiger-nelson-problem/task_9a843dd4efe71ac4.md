@@ -32,6 +32,7 @@ Given that the closest allowed equal-color cell centers are at index-distance sq
 
 ### Unlocks
 
+- [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/frt_2549f607b030|Push the frontier: Chromatic Number of the Plane (Hadwiger--Nelson Problem)]]
 - [[programs/chromatic-number-of-the-plane-hadwiger-nelson-problem/task_4c1084e44e5884d0|Classify the newly allowed close pairs at the lower square endpoint]]
 
 <!-- agihome:end -->
